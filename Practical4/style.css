@@ -1,0 +1,135 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #563d7c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header button {
+    background-color: white;
+    color: #563d7c;
+}
+
+nav {
+    background-color: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h2 {
+    color: #563d7c;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background-color: white;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px gray;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.product img:hover {
+    opacity: 0.7;
+}
+
+button {
+    background-color: #563d7c;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #8055b5;
+}
+
+.search, .cart, .category, .feedback, .dynamic {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px gray;
+}
+
+input, textarea, select {
+    display: block;
+    width: 95%;
+    padding: 10px;
+    margin: 10px auto;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 80px;
+}
+
+li {
+    padding: 8px;
+}
+
+footer {
+    background-color: #563d7c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Dark Theme */
+.dark {
+    background-color: #222;
+    color: white;
+}
+
+.dark .product,
+.dark .cart,
+.dark .search,
+.dark .category,
+.dark .feedback,
+.dark .dynamic {
+    background-color: #444;
+    color: white;
+}
+
+.dark h2 {
+    color: #d5b8ff;
+}
