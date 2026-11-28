@@ -1,0 +1,97 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2471a3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.container {
+    width: 50%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px gray;
+}
+
+h2 {
+    text-align: center;
+    color: #2471a3;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+.gender input,
+.terms input {
+    width: auto;
+}
+
+.gender, .terms {
+    margin-top: 10px;
+}
+
+textarea {
+    height: 70px;
+}
+
+button {
+    background-color: #2471a3;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #154360;
+}
+
+span {
+    color: red;
+    font-size: 13px;
+}
+
+#result {
+    text-align: center;
+    color: green;
+}
+
+footer {
+    background-color: #2471a3;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 30px;
+}
+
+@media (max-width: 700px) {
+    .container {
+        width: 85%;
+    }
+}
