@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #7e57c2, #b39ddb);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+header p {
+    margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+    background-color: #ffffff;
+    width: 85%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(80, 40, 120, 0.15);
+}
+
+h2 {
+    color: #6a1b9a;
+    margin-bottom: 15px;
+}
+
+/* Input and Select */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #b39ddb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Buttons */
+button {
+    background-color: #7e57c2;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #512da8;
+}
+
+/* Package Cards */
+.package {
+    background-color: #f3e5f5;
+    border-left: 5px solid #8e24aa;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.package h3 {
+    color: #6a1b9a;
+    margin-bottom: 10px;
+}
+
+.package p {
+    margin: 7px 0;
+}
+
+/* Messages */
+#offer {
+    color: #8e24aa;
+    font-weight: bold;
+}
+
+#message {
+    color: #6a1b9a;
+    margin: 10px 0;
+}
+
+#bookingMessage {
+    color: #6a1b9a;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* Dark Theme */
+body.dark {
+    background-color: #21152e;
+    color: white;
+}
+
+body.dark section {
+    background-color: #352344;
+    color: white;
+}
+
+body.dark h2 {
+    color: #d7b5ff;
+}
+
+body.dark .package {
+    background-color: #49305d;
+    border-left-color: #ce93d8;
+}
+
+body.dark .package h3 {
+    color: #e1bee7;
+}
+
+body.dark input,
+body.dark select {
+    background-color: #49305d;
+    color: white;
+    border-color: #9575cd;
+}
+
+body.dark button {
+    background-color: #9575cd;
+}
+
+body.dark button:hover {
+    background-color: #7e57c2;
+}
+
+body.dark #offer,
+body.dark #message,
+body.dark #bookingMessage {
+    color: #e1bee7;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+    section {
+        width: 95%;
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

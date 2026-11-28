@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WanderGo Travels</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>✈ WanderGo Travels</h1>
+        <p>Explore the World with Us!</p>
+        <button onclick="changeTheme()">Change Theme</button>
+    </header>
+
+    <section>
+        <h2>Welcome to WanderGo</h2>
+        <input type="text" id="visitorName"
+               placeholder="Enter your name">
+        <button onclick="saveVisitor()">Submit</button>
+        <p id="welcome"></p>
+    </section>
+
+    <section>
+        <h2>Special Offers</h2>
+        <p id="offer">Wait for our special offer...</p>
+    </section>
+
+    <section>
+        <h2>Select Your Destination</h2>
+
+        <select id="destination" onchange="saveDestination()">
+            <option value="">Select Destination</option>
+            <option value="Goa">Goa</option>
+            <option value="Manali">Manali</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Kerala">Kerala</option>
+        </select>
+
+        <p id="selected"></p>
+    </section>
+
+    <section>
+        <h2>Our Travel Packages</h2>
+        <button onclick="loadPackages()">Load Packages</button>
+        <p id="message"></p>
+        <div id="packages"></div>
+    </section>
+
+    <section>
+        <h2>Book Your Trip</h2>
+        <p>Click below to book your favourite trip.</p>
+        <button onclick="bookTrip()">Book Now</button>
+        <p id="bookingMessage"></p>
+    </section>
+
+    <section>
+        <h2>Travel Updates</h2>
+        <p id="updates">You have 0 new updates.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

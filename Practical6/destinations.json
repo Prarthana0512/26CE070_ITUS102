@@ -1,0 +1,23 @@
+
+[
+    {
+        "name": "Goa",
+        "description": "Enjoy beautiful beaches and water activities.",
+        "price": 12000
+    },
+    {
+        "name": "Manali",
+        "description": "Explore mountains and enjoy snowfall.",
+        "price": 15000
+    },
+    {
+        "name": "Jaipur",
+        "description": "Discover forts, palaces and culture.",
+        "price": 10000
+    },
+    {
+        "name": "Kerala",
+        "description": "Enjoy peaceful backwaters and greenery.",
+        "price": 18000
+    }
+]
